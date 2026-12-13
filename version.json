@@ -1,9 +1,15 @@
 {
-  "version": "2.0.701",
-  "notes": "La vista previa de etiquetas vuelve a salir. Una impresión nueva sigue usando el código de barras.\n\nReimprimir un trabajo de la cola busca ese producto y manda el mismo código y la misma cantidad que una impresión nueva.\n\nLa caja sigue con la misma base de 2.0.7. El conteo ya hecho no se borra. Sin internet se puede vender.",
-  "windows_url": "https://github.com/XenoBoiiii/Perfumepos-version/releases/download/v2.0.701/PerfumePOS_Setup_v2.0.701.exe",
-  "windows_sha256": "34d265876644a703c0d86267efe5ea506e05df1804950a940bb9cc9f14fb038a",
+  "version": "2.0.703",
+  "notes": "El reto de la caja usa las reglas del dashboard. Un producto cambiado cuenta solo desde el cambio. Por debajo del precio mínimo no paga. Admin y la caja no cobran. Los alias se unen. El premio de esencias pide su mínimo de gramos. Si el tablero no trae reglas, puntúa como antes.\n\nLa contraseña maestra cambió. La anterior ya no abre Sincronización.\n\nLa caja sigue con la misma base de 2.0.701. El conteo ya hecho no se borra. Sin internet se puede vender.",
+  "windows_url": "https://github.com/XenoBoiiii/Perfumepos-version/releases/download/v2.0.703/PerfumePOS_Setup_v2.0.703.exe",
+  "windows_sha256": "72c2c1a2a1830e0bf91a121a8c02517fa97ae908e18fab081a768798b0f707bb",
   "history": [
+    {
+      "version": "2.0.701",
+      "notes": "La vista previa de etiquetas vuelve a salir. Una impresión nueva sigue usando el código de barras.\n\nReimprimir un trabajo de la cola busca ese producto y manda el mismo código y la misma cantidad que una impresión nueva.\n\nLa caja sigue con la misma base de 2.0.7. El conteo ya hecho no se borra. Sin internet se puede vender.",
+      "windows_url": "https://github.com/XenoBoiiii/Perfumepos-version/releases/download/v2.0.701/PerfumePOS_Setup_v2.0.701.exe",
+      "windows_sha256": "34d265876644a703c0d86267efe5ea506e05df1804950a940bb9cc9f14fb038a"
+    },
     {
       "version": "2.0.7",
       "notes": "Simple y Solo logo quedan en el centro de la etiqueta. Tienda sigue arriba, con la tienda, la casa y el teléfono.\n\nEn Cola de impresión, Reimprimir abre la vista previa de ese trabajo y manda uno nuevo. Sirve también si el trabajo ya salió. En el teléfono es el mismo botón.\n\nLa caja sigue con la misma base de 2.0.6. El conteo ya hecho no se borra. Sin internet se puede vender.",
